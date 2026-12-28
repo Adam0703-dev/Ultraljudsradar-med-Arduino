@@ -1,5 +1,7 @@
 # Ultraljudsradar med Arduino
 
+<img width="1536" height="1024" alt="Ultrasound_Radar" src="https://github.com/user-attachments/assets/fcaf07de-8c48-4652-98ca-40d270df90ea" />
+
 ## Overview
 
 This project documents the development of an Arduino-based ultrasonic scanner with a radar-style display. A servo sweeps an ultrasonic distance sensor through 180 degrees, while a Python application displays the scan direction and detected objects.
